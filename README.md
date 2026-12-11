@@ -17,13 +17,15 @@ All test values restored
 Explain Your Code
 
 How do you pair the left and right indices, and where does your loop stop?
-- I pair the indices by using I and SIZE - 1 inside the bracket and It stops at SIZE/2 so It doesn't reverse more than once.
+-I pair the indices by using I and SIZE - 1 inside the bracket and It stops at SIZE/2 so It doesn't reverse more than once.
+
 Trace the first two swaps in the nine-element example.
-Swap 1: 6 4 9 16 7 4 9 11 1
-Swap 2: 6 11 9 16 7 4 9 4 1
+-Swap 1: 6 4 9 16 7 4 9 11 1
+-Swap 2: 6 11 9 16 7 4 9 4 1
 
 How is changing the array different from printing it backward?
 -Changing the array swaps the numbers around and printing it backward just reverses it.
+
 How did you check odd length, even length, and a single-element array?
 -I wrote the number order backward so I can get my expected result.
 
